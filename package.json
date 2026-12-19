@@ -28,18 +28,18 @@
     "dist"
   ],
   "dependencies": {
-    "axios": "^1.21.0"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
-    "@typescript/native": "npm:typescript@^7.0.2",
+    "@types/node": "^26.6.12",
+    "@typescript/native": "npm:typescript@^7.1.2",
     "jest": "^30.5.2",
     "license-webpack-plugin": "^4.0.2",
     "ts-jest": "^29.4.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "webpack": "^5.112.2",
-    "webpack-cli": "^7.3.1"
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
   },
   "keywords": [
     "api",
