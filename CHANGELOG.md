@@ -1,5 +1,12 @@
 # changelog
 
+## **2026-12-19** - new version 3.12.14
+
+* npm audit + update dependencies
+* use nodejs 26.x to build and publish
+* group dependabot security updates
+* upgrade github actions dependencies
+
 ## **2026-11-01** - new version 3.12.13
 
 * npm audit + update dependencies
