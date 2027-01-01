@@ -39,7 +39,7 @@
     "ts-jest": "^29.4.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "webpack": "^5.114.1",
-    "webpack-cli": "^7.3.3"
+    "webpack-cli": "^8.0.0"
   },
   "keywords": [
     "api",
